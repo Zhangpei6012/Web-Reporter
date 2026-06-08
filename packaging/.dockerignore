@@ -1,0 +1,51 @@
+# Dependencies
+node_modules
+npm-debug.log
+
+# Build outputs (will be rebuilt in container)
+dist
+
+# Development files
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs
+
+# Test files
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+__tests__
+
+# Documentation (not needed in container)
+*.md
+!README.md
+docs
+.trae
+
+# Docker files (avoid recursion)
+packaging/Dockerfile
+packaging/docker-compose.yml
+packaging/build.sh
+packaging/.dockerignore
+
+# Temporary files
+tmp
+temp
+*.tmp
